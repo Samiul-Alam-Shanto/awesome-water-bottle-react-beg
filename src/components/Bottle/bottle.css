@@ -1,0 +1,14 @@
+.card {
+  border: 2px solid teal;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 250px;
+}
+.card > .bottle-text {
+  text-align: start;
+}
